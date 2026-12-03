@@ -59,8 +59,8 @@
   "media_ids": {
     "02_honey": "17982438278915110"
   },
-  "paused_until": "2026-12-02T21:00+00:00",
-  "pause_reason": "26 Nov - 2 Dec scheduled manually in Meta Business Suite; API resumes 3 Dec",
+  "paused_until": "2026-12-05T08:33+00:00",
+  "pause_reason": "API error 400 on 17841462150090981/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"APvmamLoYJlq8MWHug29qsf\"}}",
   "manual_scheduled": {
     "range": "2026-11-26..2026-12-02",
     "images": 27,
