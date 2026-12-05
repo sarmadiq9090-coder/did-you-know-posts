@@ -59,8 +59,8 @@
   "media_ids": {
     "02_honey": "17982438278915110"
   },
-  "paused_until": "2026-12-05T08:33+00:00",
-  "pause_reason": "API error 400 on 17841462150090981/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"APvmamLoYJlq8MWHug29qsf\"}}",
+  "paused_until": "2026-12-07T16:13+00:00",
+  "pause_reason": "API error 400 on 17841462150090981/media: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A3jgnyraWmsQljOlMyr5jBv\"}}",
   "manual_scheduled": {
     "range": "2026-11-26..2026-12-02",
     "images": 27,
